@@ -1,0 +1,37 @@
+{
+  "itemGroup.ribbits_delight": "呱呱乐事",
+
+  "block.ribbits_delight.swamp_stew": "沼泽炖菜",
+  "block.ribbits_delight.ribbits_cutting_board": "呱呱砧板",
+
+  "item.ribbits_delight.bowl_of_swamp_stew": "碗装沼泽炖菜",
+  "item.ribbits_delight.chocoboy": "蘑古力",
+  "item.ribbits_delight.chopped_leaves": "切碎的叶片",
+  "item.ribbits_delight.daisy_cookie": "雏菊曲奇",
+  "item.ribbits_delight.daisy_honey_roll": "雏菊蜂蜜卷",
+  "item.ribbits_delight.daisy_jelly": "雏菊果冻",
+  "item.ribbits_delight.daisy_milk_tea": "雏菊奶茶",
+  "item.ribbits_delight.daisy_petals": "雏菊花瓣",
+  "item.ribbits_delight.daisy_petals_salad": "雏菊花瓣沙拉",
+  "item.ribbits_delight.lush_lily_pad_rice_roll": "繁茂睡莲糯米卷",
+  "item.ribbits_delight.lush_lily_pad_steamed_salmon": "繁茂睡莲蒸鲑鱼",
+  "item.ribbits_delight.lush_lily_pad_tea": "繁茂睡莲茶",
+  "item.ribbits_delight.popspores": "孢米花",
+  "item.ribbits_delight.ribbit_pudding": "呱呱布丁",
+  "item.ribbits_delight.ribbits_knife": "呱呱刀",
+  "item.ribbits_delight.swamp_stew": "沼泽炖菜",
+  "item.ribbits_delight.toadstool_carrot_pasta": "蕈菇胡萝卜意面",
+  "item.ribbits_delight.toadstool_cream_soup": "蕈菇奶油汤",
+  "item.ribbits_delight.toadstool_dumplings": "蕈菇饺子",
+  "item.ribbits_delight.toadstool_on_a_stick": "蕈菇在一根棍子上",
+  "item.ribbits_delight.toadstool_risotto": "蕈菇烩饭",
+  "item.ribbits_delight.toadstool_spores": "蕈菇孢子",
+  "item.ribbits_delight.toadstool_stew": "蕈菇煲",
+  "item.ribbits_delight.umbrella_leaves_cheese_rice_cake": "伞叶芝士糯米糕",
+  "item.ribbits_delight.umbrella_leaves_honey_glazed_lamb_ribs": "伞叶蜜汁羊肋条",
+  "item.ribbits_delight.umbrella_leaves_orchid_salad": "伞叶兰花沙拉",
+
+  "tooltip.ribbits_delight.ribbits_cutting_board": "+3 时运等级（提升产物概率）",
+  "tooltip.farmersdelight.daisy_milk_tea": "饮用后移除所有的负面效果",
+  "tooltip.farmersdelight.lush_lily_pad_tea": "饮用后重置上次睡眠时间"
+}

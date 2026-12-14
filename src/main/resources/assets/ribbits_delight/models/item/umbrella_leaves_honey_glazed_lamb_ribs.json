@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "ribbits_delight:item/umbrella_leaves_honey_glazed_lamb_ribs"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "farmersdelight:cooking",
+  "container": {
+    "item": "minecraft:bowl"
+  },
+  "cookingtime": 400,
+  "experience": 0.1,
+  "ingredients": [
+    {
+      "item": "ribbits:toadstool"
+    },
+    {
+      "tag": "forge:pasta"
+    },
+    {
+      "item": "minecraft:carrot"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "item": "ribbits_delight:toadstool_carrot_pasta",
+    "count": 1
+  }
+}

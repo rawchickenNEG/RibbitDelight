@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "ribbits_delight:block/ribbits_cutting_board",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "ribbits_delight:block/ribbits_cutting_board"
+    },
+    "facing=south": {
+      "model": "ribbits_delight:block/ribbits_cutting_board",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ribbits_delight:block/ribbits_cutting_board",
+      "y": 270
+    }
+  }
+}

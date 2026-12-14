@@ -1,0 +1,24 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 200,
+  "experience": 0.1,
+  "ingredients": [
+    {
+      "item": "ribbits:toadstool"
+    },
+    {
+      "tag": "forge:dough"
+    },
+    {
+      "item": "ribbits:giant_lilypad"
+    },
+    {
+      "tag": "forge:crops/onion"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "item": "ribbits_delight:toadstool_dumplings",
+    "count": 2
+  }
+}

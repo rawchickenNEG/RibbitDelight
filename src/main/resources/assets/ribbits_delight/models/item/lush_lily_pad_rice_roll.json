@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "ribbits_delight:item/lush_lily_pad_rice_roll"
+  }
+}

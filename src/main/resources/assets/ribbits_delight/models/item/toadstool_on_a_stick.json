@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "ribbits_delight:item/toadstool_on_a_stick"
+  }
+}

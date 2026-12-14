@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "io.github.rcneg.ribbitsdelight.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "minVersion": "0.8",
+  "refmap": "ribbits_delight.refmap.json",
+  "mixins": [
+    "BlockEntityTypeAccessor",
+    "CuttingBoardBlockEntityMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

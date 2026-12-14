@@ -1,0 +1,37 @@
+{
+  "itemGroup.ribbits_delight": "Ribbits Delight",
+
+  "block.ribbits_delight.swamp_stew": "Swamp Stew",
+  "block.ribbits_delight.ribbits_cutting_board": "Ribbits Cutting Board",
+
+  "item.ribbits_delight.bowl_of_swamp_stew": "Bowl Of Swamp Stew",
+  "item.ribbits_delight.chocoboy": "Chocoboy",
+  "item.ribbits_delight.chopped_leaves": "Chopped Leaves",
+  "item.ribbits_delight.daisy_cookie": "Daisy Cookie",
+  "item.ribbits_delight.daisy_honey_roll": "Daisy Honey Roll",
+  "item.ribbits_delight.daisy_jelly": "Daisy Jelly",
+  "item.ribbits_delight.daisy_milk_tea": "Daisy Milk Tea",
+  "item.ribbits_delight.daisy_petals": "Daisy Petals",
+  "item.ribbits_delight.daisy_petals_salad": "Daisy Petals Salad",
+  "item.ribbits_delight.lush_lily_pad_rice_roll": "Lush Lily Pad Rice Roll",
+  "item.ribbits_delight.lush_lily_pad_steamed_salmon": "Lush Lily Pad Steamed Salmon",
+  "item.ribbits_delight.lush_lily_pad_tea": "Lush Lily Pad Tea",
+  "item.ribbits_delight.popspores": "Popspores",
+  "item.ribbits_delight.ribbit_pudding": "Ribbit Pudding",
+  "item.ribbits_delight.ribbits_knife": "Ribbits Knife",
+  "item.ribbits_delight.swamp_stew": "Swamp Stew",
+  "item.ribbits_delight.toadstool_carrot_pasta": "Toadstool Carrot Pasta",
+  "item.ribbits_delight.toadstool_cream_soup": "Toadstool Cream Soup",
+  "item.ribbits_delight.toadstool_dumplings": "Toadstool Dumplings",
+  "item.ribbits_delight.toadstool_on_a_stick": "Toadstool On A Stick",
+  "item.ribbits_delight.toadstool_risotto": "Toadstool Risotto",
+  "item.ribbits_delight.toadstool_spores": "Toadstool Spores",
+  "item.ribbits_delight.toadstool_stew": "Toadstool Stew",
+  "item.ribbits_delight.umbrella_leaves_cheese_rice_cake": "Umbrella Leaves Cheese Rice Cake",
+  "item.ribbits_delight.umbrella_leaves_honey_glazed_lamb_ribs": "Umbrella Leaves Honey Glazed Lamb Ribs",
+  "item.ribbits_delight.umbrella_leaves_orchid_salad": "Umbrella Leaves Orchid Salad",
+
+  "tooltip.ribbits_delight.ribbits_cutting_board": "+3 Fortune (increase the probabilities of output)",
+  "tooltip.farmersdelight.daisy_milk_tea": "Remove all negative effects after consume.",
+  "tooltip.farmersdelight.lush_lily_pad_tea": "Reset Time Since Last Rest after consume."
+}
