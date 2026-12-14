@@ -1,0 +1,34 @@
+{
+  "type": "farmersdelight:cooking",
+  "container": {
+    "count": 1,
+    "id": "minecraft:cauldron"
+  },
+  "cookingtime": 400,
+  "experience": 0.1,
+  "ingredients": [
+    {
+      "item": "ribbits:toadstool"
+    },
+    {
+      "item": "ribbits:giant_lilypad"
+    },
+    {
+      "item": "ribbits:swamp_daisy"
+    },
+    {
+      "item": "ribbits:umbrella_leaf"
+    },
+    {
+      "item": "minecraft:seagrass"
+    },
+    {
+      "tag": "c:slimeballs"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "count": 1,
+    "id": "ribbits_delight:swamp_stew"
+  }
+}

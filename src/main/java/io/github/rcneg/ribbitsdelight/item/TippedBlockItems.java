@@ -1,28 +1,26 @@
 package io.github.rcneg.ribbitsdelight.item;
 
+import java.util.List;
 import net.minecraft.ChatFormatting;
+import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.item.BlockItem;
-import net.minecraft.world.item.ItemNameBlockItem;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.TooltipFlag;
-import net.minecraft.world.level.Level;
+import net.minecraft.world.item.Item.Properties;
 import net.minecraft.world.level.block.Block;
-import net.minecraftforge.api.distmarker.Dist;
-import net.minecraftforge.api.distmarker.OnlyIn;
-
-import javax.annotation.Nullable;
-import java.util.List;
+import net.neoforged.api.distmarker.Dist;
+import net.neoforged.api.distmarker.OnlyIn;
 
 public class TippedBlockItems extends BlockItem {
-    public TippedBlockItems(Block p_40565_, Properties p_40566_) {
-        super(p_40565_, p_40566_);
-    }
+   public TippedBlockItems(Block block, Properties properties) {
+      super(block, properties);
+   }
 
-    @OnlyIn(Dist.CLIENT)
-    public void appendHoverText(ItemStack stack, @Nullable Level worldIn, List<Component> tooltip, TooltipFlag flagIn)
-    {
-        String string = "tooltip.ribbits_delight." + stack.getItem();
-        tooltip.add(Component.translatable(string).withStyle(ChatFormatting.BLUE));
-    }
+   @Override
+   @OnlyIn(Dist.CLIENT)
+   public void appendHoverText(ItemStack stack, TooltipContext context, List<Component> tooltip, TooltipFlag flagIn) {
+      String string = "tooltip.ribbits_delight." + BuiltInRegistries.ITEM.getKey(stack.getItem()).getPath();
+      tooltip.add(Component.translatable(string).withStyle(ChatFormatting.BLUE));
+   }
 }

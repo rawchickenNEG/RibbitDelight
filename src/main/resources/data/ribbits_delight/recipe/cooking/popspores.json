@@ -1,0 +1,28 @@
+{
+  "type": "farmersdelight:cooking",
+  "container": {
+    "count": 1,
+    "id": "minecraft:paper"
+  },
+  "cookingtime": 200,
+  "experience": 0.1,
+  "ingredients": [
+    {
+      "item": "ribbits_delight:toadstool_spores"
+    },
+    {
+      "item": "ribbits_delight:toadstool_spores"
+    },
+    {
+      "item": "ribbits_delight:toadstool_spores"
+    },
+    {
+      "item": "minecraft:sugar"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "count": 1,
+    "id": "ribbits_delight:popspores"
+  }
+}

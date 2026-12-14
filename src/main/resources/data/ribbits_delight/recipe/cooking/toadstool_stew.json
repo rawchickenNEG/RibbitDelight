@@ -1,0 +1,22 @@
+{
+  "type": "farmersdelight:cooking",
+  "container": {
+    "count": 1,
+    "id": "minecraft:bowl"
+  },
+  "cookingtime": 400,
+  "experience": 0.1,
+  "ingredients": [
+    {
+      "item": "ribbits:toadstool"
+    },
+    {
+      "item": "ribbits_delight:toadstool_spores"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "count": 1,
+    "id": "ribbits_delight:toadstool_stew"
+  }
+}

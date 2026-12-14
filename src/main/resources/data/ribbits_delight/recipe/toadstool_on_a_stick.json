@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "ribbits:toadstool"
+    },
+    {
+      "tag": "ribbits_delight:leaves"
+    },
+    {
+      "item": "minecraft:stick"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "ribbits_delight:toadstool_on_a_stick"
+  }
+}

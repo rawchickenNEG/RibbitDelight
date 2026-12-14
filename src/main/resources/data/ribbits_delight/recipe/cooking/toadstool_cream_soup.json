@@ -1,0 +1,28 @@
+{
+  "type": "farmersdelight:cooking",
+  "container": {
+    "count": 1,
+    "id": "ribbits:toadstool"
+  },
+  "cookingtime": 400,
+  "experience": 0.1,
+  "ingredients": [
+    {
+      "item": "ribbits_delight:toadstool_spores"
+    },
+    {
+      "item": "ribbits_delight:toadstool_spores"
+    },
+    {
+      "tag": "c:drinks/milk"
+    },
+    {
+      "tag": "c:crops/onion"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "count": 1,
+    "id": "ribbits_delight:toadstool_cream_soup"
+  }
+}

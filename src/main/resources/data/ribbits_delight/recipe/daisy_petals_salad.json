@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "ribbits_delight:daisy"
+    },
+    {
+      "tag": "ribbits_delight:daisy"
+    },
+    {
+      "tag": "ribbits_delight:leaves"
+    },
+    {
+      "item": "minecraft:bowl"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "ribbits_delight:daisy_petals_salad"
+  }
+}

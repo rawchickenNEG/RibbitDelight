@@ -1,0 +1,24 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 400,
+  "experience": 0.1,
+  "ingredients": [
+    {
+      "tag": "ribbits_delight:leaves"
+    },
+    {
+      "tag": "c:slimeballs"
+    },
+    {
+      "tag": "c:crops/rice"
+    },
+    {
+      "tag": "c:drinks/milk"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "count": 1,
+    "id": "ribbits_delight:umbrella_leaves_cheese_rice_cake"
+  }
+}

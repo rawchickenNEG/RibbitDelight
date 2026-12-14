@@ -1,0 +1,31 @@
+{
+  "type": "farmersdelight:cooking",
+  "container": {
+    "count": 1,
+    "id": "minecraft:bowl"
+  },
+  "cookingtime": 400,
+  "experience": 0.1,
+  "ingredients": [
+    {
+      "tag": "ribbits_delight:daisy"
+    },
+    {
+      "tag": "ribbits_delight:daisy"
+    },
+    {
+      "tag": "c:slimeballs"
+    },
+    {
+      "tag": "c:slimeballs"
+    },
+    {
+      "item": "minecraft:sugar"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "count": 1,
+    "id": "ribbits_delight:daisy_jelly"
+  }
+}
