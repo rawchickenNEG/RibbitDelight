@@ -38,12 +38,12 @@ public class ItemRegistry {
    public static final DeferredItem<Item> DAISY_HONEY_ROLL = ITEMS.register(
       "daisy_honey_roll", () -> new ConsumableItem(foodBuilder(RDFoodValues.DAISY_HONEY_ROLL), true)
    );
-   public static final DeferredItem<Item> DAISY_JELLY = ITEMS.register("daisy_jelly", () -> new ConsumableItem(foodBuilder(RDFoodValues.DAISY_JELLY), true));
+   public static final DeferredItem<Item> DAISY_JELLY = ITEMS.register("daisy_jelly", () -> new ConsumableItem(bowlFoodBuilder(RDFoodValues.DAISY_JELLY), true));
    public static final DeferredItem<Item> DAISY_MILK_TEA = ITEMS.register(
       "daisy_milk_tea", () -> new DaisyMilkTeaItem(new Properties().craftRemainder(Items.GLASS_BOTTLE).stacksTo(16))
    );
    public static final DeferredItem<Item> DAISY_PETALS_SALAD = ITEMS.register(
-      "daisy_petals_salad", () -> new ConsumableItem(foodBuilder(RDFoodValues.DAISY_PETALS_SALAD), true)
+      "daisy_petals_salad", () -> new ConsumableItem(bowlFoodBuilder(RDFoodValues.DAISY_PETALS_SALAD), true)
    );
    public static final DeferredItem<Item> LUSH_LILY_PAD_RICE_ROLL = ITEMS.register(
       "lush_lily_pad_rice_roll", () -> new ConsumableItem(foodBuilder(RDFoodValues.LUSH_LILY_PAD_RICE_ROLL), true)
