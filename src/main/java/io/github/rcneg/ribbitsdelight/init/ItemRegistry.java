@@ -33,9 +33,9 @@ public class ItemRegistry {
     public static final RegistryObject<Item> CHOCOBOY = ITEMS.register("chocoboy", () -> new ConsumableItem(foodBuilder(RDFoodValues.CHOCOBOY), true));
     public static final RegistryObject<Item> DAISY_COOKIE = ITEMS.register("daisy_cookie", () -> new ConsumableItem(foodBuilder(RDFoodValues.DAISY_COOKIE), true));
     public static final RegistryObject<Item> DAISY_HONEY_ROLL = ITEMS.register("daisy_honey_roll", () -> new ConsumableItem(foodBuilder(RDFoodValues.DAISY_HONEY_ROLL), true));
-    public static final RegistryObject<Item> DAISY_JELLY = ITEMS.register("daisy_jelly", () -> new ConsumableItem(foodBuilder(RDFoodValues.DAISY_JELLY), true));
+    public static final RegistryObject<Item> DAISY_JELLY = ITEMS.register("daisy_jelly", () -> new ConsumableItem(bowlFoodBuilder(RDFoodValues.DAISY_JELLY), true));
     public static final RegistryObject<Item> DAISY_MILK_TEA = ITEMS.register("daisy_milk_tea", () -> new DaisyMilkTeaItem(new Item.Properties().craftRemainder(Items.GLASS_BOTTLE).stacksTo(16)));
-    public static final RegistryObject<Item> DAISY_PETALS_SALAD = ITEMS.register("daisy_petals_salad", () -> new ConsumableItem(foodBuilder(RDFoodValues.DAISY_PETALS_SALAD), true));
+    public static final RegistryObject<Item> DAISY_PETALS_SALAD = ITEMS.register("daisy_petals_salad", () -> new ConsumableItem(bowlFoodBuilder(RDFoodValues.DAISY_PETALS_SALAD), true));
     public static final RegistryObject<Item> LUSH_LILY_PAD_RICE_ROLL = ITEMS.register("lush_lily_pad_rice_roll", () -> new ConsumableItem(foodBuilder(RDFoodValues.LUSH_LILY_PAD_RICE_ROLL), true));
     public static final RegistryObject<Item> LUSH_LILY_PAD_STEAMED_SALMON = ITEMS.register("lush_lily_pad_steamed_salmon", () -> new ConsumableItem(foodBuilder(RDFoodValues.LUSH_LILY_PAD_STEAMED_SALMON), true));
     public static final RegistryObject<Item> LUSH_LILY_PAD_TEA = ITEMS.register("lush_lily_pad_tea", () -> new LushLilyPadTeaItem(new Item.Properties().craftRemainder(Items.GLASS_BOTTLE).stacksTo(16)));
